@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Photo Send Switch</string>
+    <string name="need_access">Allow \"All files access\" so the app can copy your photos.</string>
+    <string name="open_settings">Open settings</string>
+    <string name="status_on">ON\nPhotos you take from now will be sent.</string>
+    <string name="status_off">OFF\nPhotos you take will not be sent.</string>
+    <string name="turn_on">Turn on</string>
+    <string name="turn_off">Turn off</string>
+    <string name="on">On</string>
+    <string name="off">Off</string>
+    <string name="source">Camera folder: %1$s</string>
+    <string name="outbox">Sync this folder: %1$s</string>
+    <string name="retention">Delete copies: %1$s</string>
+    <string name="keep">never</string>
+    <string name="one_day">after 1 day</string>
+    <string name="seven_days">after 7 days</string>
+    <string name="retention_warning">Deleting a copy also deletes it on synced devices, unless the receiving side ignores deletions. Set that up first (see the README).</string>
+    <string name="ok">OK</string>
+    <string name="cancel">Cancel</string>
+</resources>

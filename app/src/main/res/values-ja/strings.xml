@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">写真送信スイッチ</string>
+    <string name="need_access">写真をコピーするために，「すべてのファイルへのアクセス」を許可してください．</string>
+    <string name="open_settings">設定を開く</string>
+    <string name="status_on">オン\n今から撮る写真を送ります．</string>
+    <string name="status_off">オフ\n撮った写真は送りません．</string>
+    <string name="turn_on">オンにする</string>
+    <string name="turn_off">オフにする</string>
+    <string name="on">オン</string>
+    <string name="off">オフ</string>
+    <string name="source">カメラの保存先: %1$s</string>
+    <string name="outbox">同期するフォルダ: %1$s</string>
+    <string name="retention">コピーの削除: %1$s</string>
+    <string name="keep">しない</string>
+    <string name="one_day">1日後</string>
+    <string name="seven_days">7日後</string>
+    <string name="retention_warning">受け取る側で「削除を無視」を設定していないと，コピーを消したときに同期先の写真も消えます．先に設定してください(README を参照)．</string>
+    <string name="ok">OK</string>
+    <string name="cancel">キャンセル</string>
+</resources>
